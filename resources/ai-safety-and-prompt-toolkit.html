@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K1GSKJ25Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K1GSKJ25Q4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Safety Rules &amp; Executive Prompt Toolkit | Lynn Fernando</title>
+  <meta name="description" content="What never to share with AI tools, plus 4 copy-paste prompts for executives: boardroom voice, deal summaries, content repurposing, and investor outreach." />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lynnfernando.com/resources/ai-safety-and-prompt-toolkit.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AI Safety Rules &amp; Executive Prompt Toolkit | Lynn Fernando" />
+  <meta property="og:description" content="What never to share with AI tools, plus 4 copy-paste prompts for executives: boardroom voice, deal summaries, content repurposing, and investor outreach." />
+  <meta property="og:url" content="https://lynnfernando.com/resources/ai-safety-and-prompt-toolkit.html" />
+  <meta property="og:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Lynn Fernando" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Safety Rules &amp; Executive Prompt Toolkit | Lynn Fernando" />
+  <meta name="twitter:description" content="What never to share with AI tools, plus 4 copy-paste prompts for executives: boardroom voice, deal summaries, content repurposing, and investor outreach." />
+  <meta name="twitter:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./resources.css" />
+  <style>
+    .toolkit-content { display: block; margin-top: 0; }
+    .toolkit-content.visible { display: block; }
+
+    .safety-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px 24px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 3px;
+      margin-bottom: 12px;
+    }
+    .safety-row__icon {
+      font-size: 20px;
+      flex-shrink: 0;
+      width: 32px;
+      text-align: center;
+      margin-top: 2px;
+    }
+    .safety-row__body { flex: 1; }
+    .safety-row__title {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      color: #f5f0eb;
+      margin-bottom: 6px;
+    }
+    .safety-row__text {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #8a8a8a;
+      line-height: 1.65;
+    }
+    .safety-row--danger { border-left: 3px solid #f87171; }
+    .safety-row--warning { border-left: 3px solid #fbbf24; }
+    .safety-row--success { border-left: 3px solid #4ade80; }
+
+    .rule-of-thumb {
+      margin: 32px 0 0;
+      padding: 20px 24px;
+      background: rgba(201,168,76,0.05);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 3px;
+    }
+    .rule-of-thumb__label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #c9a84c;
+      margin-bottom: 8px;
+    }
+    .rule-of-thumb__text {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: #f5f0eb;
+      line-height: 1.65;
+      font-style: italic;
+    }
+
+    .prompt-card {
+      padding: 32px 28px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 3px;
+      margin-bottom: 24px;
+    }
+    .prompt-card__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .prompt-card__week {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #0a0a0a;
+      background: #c9a84c;
+      padding: 4px 10px;
+      border-radius: 2px;
+    }
+    .prompt-card__use {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+    }
+    .prompt-card__title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 300;
+      color: #f5f0eb;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .prompt-card__desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: #8a8a8a;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .prompt-card__prompt {
+      padding: 20px 24px;
+      background: rgba(201,168,76,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: #c9a84c;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      margin-bottom: 16px;
+    }
+    .prompt-card__prompt::before {
+      content: 'COPY & PASTE';
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.4);
+      margin-bottom: 12px;
+    }
+    .prompt-card__tip {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .prompt-card__tip-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c9a84c;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+    .prompt-card__tip-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #8a8a8a;
+      line-height: 1.6;
+    }
+    .prompt-card__tags {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .prompt-card__tag {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #555;
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 4px 10px;
+      border-radius: 2px;
+    }
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #c9a84c;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 34px;
+      font-weight: 300;
+      color: #f5f0eb;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .section-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: #c0b9b0;
+      line-height: 1.75;
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AI Safety Rules &amp; Executive Prompt Toolkit | Lynn Fernando",
+  "datePublished": "2026-07-31",
+  "dateModified": "2026-07-31",
+  "author": {
+    "@type": "Person",
+    "name": "Lynn Fernando",
+    "url": "https://lynnfernando.com/about.html",
+    "jobTitle": "CEO & Principal of REV Global"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Lynn Fernando",
+    "url": "https://lynnfernando.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://lynnfernando.com/resources/ai-safety-and-prompt-toolkit.html"
+  },
+  "description": "What never to share with AI tools, plus 4 copy-paste prompts for executives: boardroom voice, deal summaries, content repurposing, and investor outreach.",
+  "image": "https://lynnfernando.com/images/lynn-fernando.jpg"
+}
+</script>
+</head>
+<body>
+<img src="https://tracker.metricool.com/c3po.jpg?hash=46efb82bdcd29f3211fbc72f7022c210" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none" aria-hidden="true"/>
+
+<!-- NAV -->
+<nav class="res-nav">
+  <div class="res-nav__inner">
+    <a href="../index.html#resources" class="res-nav__back">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Resources
+    </a>
+    <a href="../index.html" class="res-nav__logo">Lynn Fernando</a>
+      <div class="res-nav__social">
+        <a href="https://www.instagram.com/lynnfernandoofficial" target="_blank" rel="me noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.6"/><circle cx="17.35" cy="6.65" r="1.05" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lynnfernando/" target="_blank" rel="me noopener" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S.02 4.88.02 3.5 1.14 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.25h4.56V23H.22V8.25zM8.34 8.25h4.37v2.01h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V23h-4.56v-6.55c0-1.56-.03-3.57-2.18-3.57-2.18 0-2.51 1.7-2.51 3.46V23H8.34V8.25z"/></svg>
+        </a>
+      </div>
+
+    <a href="../index.html#resources" class="res-nav__resources">All Resources</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="res-hero">
+  <div class="res-hero__inner">
+    <div class="res-hero__meta">
+      <span class="res-hero__tag">Toolkit</span>
+
+    </div>
+    <h1 class="res-hero__title">AI Safety Rules &amp; Executive <em>Prompt Toolkit</em></h1>
+    <p class="res-hero__desc">What never to share with any AI tool, plus 4 copy-paste prompts that will make you sound like the executive you are. No technical knowledge required.</p>
+  </div>
+</section>
+
+<!-- BODY -->
+<main class="res-body">
+  <div class="res-content">
+      <div class="toolkit-content" >
+
+        <!-- Part 1: Safety -->
+        <div style="margin-bottom: 64px;">
+          <span class="section-label">Part 01: AI Safety Briefing</span>
+          <h2 class="section-title">What NOT To Share With Any AI Tool</h2>
+          <p class="section-desc">Before you use any AI tool at work, your team needs to know these boundaries. Print this. Share it. Put it in your onboarding docs.</p>
+
+          <div class="safety-row safety-row--danger">
+            <div class="safety-row__icon">&#128683;</div>
+            <div class="safety-row__body">
+              <div class="safety-row__title">Never share login credentials or passwords</div>
+              <div class="safety-row__text">Even "just to help me log in," no AI tool needs your passwords. Ever. Full stop.</div>
+            </div>
+          </div>
+
+          <div class="safety-row safety-row--danger">
+            <div class="safety-row__icon">&#128683;</div>
+            <div class="safety-row__body">
+              <div class="safety-row__title">Client names + deal specifics together</div>
+              <div class="safety-row__text">Use initials or "Client A." Combine a real name with a dollar amount and you've created a data liability.</div>
+            </div>
+          </div>
+
+          <div class="safety-row safety-row--warning">
+            <div class="safety-row__icon">&#9888;&#65039;</div>
+            <div class="safety-row__body">
+              <div class="safety-row__title">Social Security or EIN numbers</div>
+              <div class="safety-row__text">Never input these into a free AI interface. Use enterprise tiers with signed data privacy agreements.</div>
+            </div>
+          </div>
+
+          <div class="safety-row safety-row--warning">
+            <div class="safety-row__icon">&#9888;&#65039;</div>
+            <div class="safety-row__body">
+              <div class="safety-row__title">Wire instructions or banking details</div>
+              <div class="safety-row__text">AI tools can be accessed through shared networks. No financial routing info, ever.</div>
+            </div>
+          </div>
+
+          <div class="safety-row safety-row--success">
+            <div class="safety-row__icon">&#9989;</div>
+            <div class="safety-row__body">
+              <div class="safety-row__title">Safe: anonymized data + context</div>
+              <div class="safety-row__text">Remove names, swap real numbers for ranges, describe deals in general terms. You get 95% of the value.</div>
+            </div>
+          </div>
+
+          <div class="rule-of-thumb">
+            <div class="rule-of-thumb__label">Rule of Thumb</div>
+            <div class="rule-of-thumb__text">Would you be comfortable if this appeared in a press release? If not, anonymize it first.</div>
+          </div>
+        </div>
+
+        <!-- Part 2: Boardroom Voice -->
+        <div style="margin-bottom: 24px;">
+          <span class="section-label">Part 02: Executive Prompts</span>
+          <h2 class="section-title">4 Prompts Every Executive Should Have Bookmarked</h2>
+          <p class="section-desc">These are the exact prompts Lynn uses with clients. Copy them, customize them, and use them daily. Each one is designed to save you 30+ minutes per task.</p>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-card__header">
+            <span class="prompt-card__week">Week 1</span>
+            <span class="prompt-card__use">Use with: Claude (recommended) or ChatGPT</span>
+          </div>
+          <div class="prompt-card__title">The Boardroom Voice Prompt</div>
+          <div class="prompt-card__desc">Instantly elevate any writing to executive-level clarity and authority.</div>
+          <div class="prompt-card__prompt">Rewrite the following text in a boardroom-ready executive voice. Requirements: confident but not arrogant, specific not vague, active verbs, no corporate jargon, no filler phrases like "it's important to note." Strip any hedging language. Make every sentence earn its place.
+
+[PASTE YOUR TEXT HERE]</div>
+          <div class="prompt-card__tip">
+            <span class="prompt-card__tip-label">Pro Tip:</span>
+            <span class="prompt-card__tip-text">Use this after you've drafted anything: emails, proposals, investor updates. It's your final polish layer.</span>
+          </div>
+          <div class="prompt-card__tags">
+            <span class="prompt-card__tag">Writing</span>
+            <span class="prompt-card__tag">Executive</span>
+            <span class="prompt-card__tag">Brand Voice</span>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-card__header">
+            <span class="prompt-card__week">Week 2</span>
+            <span class="prompt-card__use">Use with: Claude (best for financial docs)</span>
+          </div>
+          <div class="prompt-card__title">The Deal Summary Prompt</div>
+          <div class="prompt-card__desc">Turn messy deal notes into a clean 1-page executive summary in seconds.</div>
+          <div class="prompt-card__prompt">You are an M&amp;A analyst. Turn the following deal notes into a structured 1-page executive summary with these sections: (1) Deal Overview, (2) Key Financials, (3) Strategic Rationale, (4) Risks &amp; Mitigants, (5) Recommended Next Step. Use bullet points under each section. Be concise; max 3 bullets per section. Tone: professional and direct.
+
+[PASTE YOUR DEAL NOTES HERE]</div>
+          <div class="prompt-card__tip">
+            <span class="prompt-card__tip-label">Pro Tip:</span>
+            <span class="prompt-card__tip-text">Anonymize client names before pasting. Use "Target Co." and "Acquirer Co." instead of real names.</span>
+          </div>
+          <div class="prompt-card__tags">
+            <span class="prompt-card__tag">M&amp;A</span>
+            <span class="prompt-card__tag">Finance</span>
+            <span class="prompt-card__tag">Deal Flow</span>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-card__header">
+            <span class="prompt-card__week">Week 3</span>
+            <span class="prompt-card__use">Use with: Claude or ChatGPT</span>
+          </div>
+          <div class="prompt-card__title">The Content Repurpose Prompt</div>
+          <div class="prompt-card__desc">Turn one piece of content into 5 formats for 5 different channels.</div>
+          <div class="prompt-card__prompt">Take the content below and repurpose it into 5 formats:
+1. LinkedIn post (under 200 words, hook first, end with question)
+2. Instagram caption (punchy, 3 lines max, 3 relevant hashtags)
+3. Email newsletter intro paragraph (warm, personal, 3 sentences)
+4. Twitter/X thread (5 tweets, numbered, last tweet = CTA)
+5. One-liner for a slide deck
+
+Keep my voice: bold, empathetic, action-oriented. I'm a woman founder and PE advisor.
+
+[PASTE YOUR ORIGINAL CONTENT HERE]</div>
+          <div class="prompt-card__tip">
+            <span class="prompt-card__tip-label">Pro Tip:</span>
+            <span class="prompt-card__tip-text">Feed it your best newsletter issue and you'll have a month of social content in 5 minutes.</span>
+          </div>
+          <div class="prompt-card__tags">
+            <span class="prompt-card__tag">Content</span>
+            <span class="prompt-card__tag">Social</span>
+            <span class="prompt-card__tag">Repurpose</span>
+          </div>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-card__header">
+            <span class="prompt-card__week">Week 4</span>
+            <span class="prompt-card__use">Use with: Claude (best for financial/legal tone)</span>
+          </div>
+          <div class="prompt-card__title">The Investor Outreach Prompt</div>
+          <div class="prompt-card__desc">Cold outreach that doesn't feel cold: personalized, specific, and easy to say yes to.</div>
+          <div class="prompt-card__prompt">Write a cold outreach email to a potential LP investor for my fund. Details:
+- Fund focus: [YOUR FUND'S FOCUS AREA]
+- Target raise: [AMOUNT]
+- My background: [YOUR 2-LINE BIO]
+- Why I'm reaching out to them specifically: [THEIR BACKGROUND/CONNECTION]
+
+Requirements: Under 200 words. Subject line included. One specific ask at the end (a 20-minute call). No hype language. No attachments mentioned. Professional but human.</div>
+          <div class="prompt-card__tip">
+            <span class="prompt-card__tip-label">Pro Tip:</span>
+            <span class="prompt-card__tip-text">Customize the "why I'm reaching out" line for every single send. Personalization is the difference between ignored and replied to.</span>
+          </div>
+          <div class="prompt-card__tags">
+            <span class="prompt-card__tag">Investor</span>
+            <span class="prompt-card__tag">Fundraising</span>
+            <span class="prompt-card__tag">Cold Outreach</span>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 48px 0 24px; border-top: 1px solid rgba(255,255,255,0.07);">
+          <span class="section-label">Want Prompts Built For Your Business?</span>
+          <h2 class="section-title" style="max-width: 500px; margin: 0 auto 16px;">Get a Custom AI <em>Prompt Library</em></h2>
+          <p class="section-desc" style="max-width: 460px; margin: 0 auto 32px;">Book a consultation and Lynn will build a custom prompt library tailored to your industry, team, and workflows.</p>
+          <a href="https://calendar.app.google/uy2V7beBmZ3WiRDk8" target="_blank" rel="noopener" class="btn btn-primary" style="width: auto; display: inline-flex;">Book a Call with Lynn</a>
+        </div>
+
+      </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="res-footer">
+  <div class="res-footer__inner">
+    <p class="res-footer__copy">&copy; 2026 Lynn Fernando. All rights reserved.</p>
+    <nav class="res-footer__links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#resources">Resources</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+
+</body>
+</html>

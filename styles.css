@@ -33,6 +33,14 @@
 
 html { scroll-behavior: smooth; font-size: 16px; }
 
+/* Paused 2026-08-31: speaking + investor stay in HTML, hidden from site while FT search */
+.speaking[hidden],
+.investments[hidden],
+.contact-option[hidden],
+.manifesto-paused[hidden] {
+  display: none !important;
+}
+
 body {
   font-family: var(--font-sans);
   background: var(--black);
@@ -159,12 +167,41 @@ body {
   align-items: center;
 }
 .nav-logo-img {
-  height: 44px;
+  height: 52px;
   width: auto;
   display: block;
   transition: opacity 0.3s;
 }
 .nav-logo:hover .nav-logo-img { opacity: 0.85; }
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.nav-social {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: var(--gold);
+  text-decoration: none;
+  opacity: 0.92;
+  transition: opacity 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+.nav-social-link svg {
+  display: block;
+}
+.nav-social-link:hover {
+  opacity: 1;
+  color: var(--gold-light);
+  transform: translateY(-1px);
+}
 
 /* Hero logo */
 .hero-logo-wrap {
@@ -521,6 +558,104 @@ body {
 }
 
 /* ============================================
+   NOW BUILDING — Maliguna + Aura + M&A
+   ============================================ */
+.now-building {
+  padding: 0 0 var(--section-pad);
+  background: var(--black);
+}
+.now-building-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.now-card {
+  padding: 56px 36px;
+  position: relative;
+  background: transparent;
+  transition: background 0.4s ease;
+}
+.now-card:not(:last-child) {
+  border-right: 1px solid var(--border-subtle);
+}
+.now-card:hover { background: rgba(201, 168, 76, 0.03); }
+.now-card__tag {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+  display: block;
+}
+.now-card h3 {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--white);
+  margin: 0 0 16px;
+}
+.now-card p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin: 0 0 28px;
+  max-width: 440px;
+}
+.now-card .btn { width: auto; }
+
+.now-card--featured {
+  background: rgba(201, 168, 76, 0.045);
+}
+.now-card--featured h3 {
+  font-size: 40px;
+}
+.now-card--featured p {
+  max-width: 720px;
+}
+.now-card__logo {
+  display: block;
+  height: 36px;
+  width: auto;
+  max-width: 280px;
+}
+.now-card--featured .now-card__logo,
+.platform-card .now-card__logo {
+  height: 40px;
+  max-width: 320px;
+}
+.platform-card h3 .now-card__logo {
+  height: 28px;
+  max-width: 240px;
+}
+
+@media (min-width: 901px) {
+  .now-building-grid--five {
+    grid-template-columns: 1fr 1fr;
+  }
+  .now-building-grid--five .now-card:first-child {
+    grid-column: 1 / -1;
+    border-right: none;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .now-building-grid--five .now-card:nth-child(2),
+  .now-building-grid--five .now-card:nth-child(4) {
+    border-right: 1px solid var(--border-subtle);
+  }
+  .now-building-grid--five .now-card:nth-child(3),
+  .now-building-grid--five .now-card:nth-child(5) {
+    border-right: none;
+  }
+  .now-building-grid--five .now-card:nth-child(2),
+  .now-building-grid--five .now-card:nth-child(3) {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+/* ============================================
    PLATFORM
    ============================================ */
 .platform {
@@ -542,7 +677,7 @@ body {
 }
 .platform-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 0;
   position: relative;
 }
@@ -1647,7 +1782,7 @@ body {
   align-items: center;
   gap: 72px;
   width: max-content;
-  animation: logoScroll 28s linear infinite;
+  animation: logoScroll 72s linear infinite;
 }
 .logo-track:hover { animation-play-state: paused; }
 .logo-item {
@@ -1667,6 +1802,37 @@ body {
   object-fit: contain;
   filter: brightness(0) invert(1);
 }
+
+
+/* Logo scroll 2026-11-13: text fallbacks, optional owned marks, optical sizing */
+.logo-item--wide img {
+  max-width: 220px;
+}
+.logo-item--stacked {
+  height: 40px;
+}
+.logo-item--compact {
+  height: 32px;
+}
+.logo-item--text {
+  height: auto;
+  min-height: 40px;
+  max-width: 160px;
+}
+.logo-item--text span {
+  display: block;
+  color: #fff;
+  font-family: var(--font-sans, "Inter", Helvetica, Arial, sans-serif);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: normal;
+}
+/* To hide Aura and Ayana: add .logo-track.is-without-optional .logo-item--optional { display: none; }
+   and shorten animation to 60s (15 marks). */
 
 @keyframes logoScroll {
   0%   { transform: translateX(0); }
@@ -1726,6 +1892,68 @@ body {
   margin-bottom: 48px;
   line-height: 1.8;
 }
+/* Stay connected dual path */
+.stay-connected {
+  padding: var(--section-pad) 0;
+  background: var(--dark);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.stay-connected-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.stay-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 32px 28px;
+  border: 1px solid var(--border);
+  background: var(--black);
+  transition: border-color 0.2s, transform 0.2s;
+}
+.stay-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+.stay-card__label {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.stay-card__title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 28px;
+  color: var(--white);
+  margin: 0 0 12px;
+}
+.stay-card__desc {
+  color: var(--text-light);
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 0 0 20px;
+}
+.stay-card__cta {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+@media (max-width: 720px) {
+  .stay-connected-grid { grid-template-columns: 1fr; }
+}
+
 .contact-options { display: flex; flex-direction: column; gap: 28px; }
 .contact-option strong {
   display: block;
@@ -1963,6 +2191,12 @@ body {
   .photo-frame { max-width: 260px; }
   .about-preview-stats { grid-template-columns: 1fr 1fr; }
 
+  .now-building-grid { grid-template-columns: 1fr; }
+  .now-card:not(:last-child) { border-right: none; border-bottom: 1px solid var(--border-subtle); }
+  .now-card { padding: 48px 28px; }
+  .now-card h3 { font-size: 30px; }
+  .now-card--featured h3 { font-size: 34px; }
+  .now-card__logo { height: 32px; }
   .platform-grid { grid-template-columns: 1fr 1fr; }
   .platform-card:nth-child(2)::after { display: none; }
   .platform-card { border-bottom: 1px solid var(--border-subtle); }
@@ -2006,6 +2240,9 @@ body {
 
   .container { padding: 0 20px; }
   .nav-inner { padding: 0 20px; }
+  .nav-brand { gap: 10px; }
+  .nav-social-link { width: 30px; height: 30px; }
+  .nav-logo-img { height: 48px; }
 
   /* Nav mobile menu */
   .nav-toggle { display: flex; }
@@ -2992,4 +3229,14 @@ body {
 @media (max-width: 640px) {
   .commercial-buyers { padding: 28px 20px 24px; }
   .commercial-stat { padding: 24px 20px; }
+}
+
+/* Gold sand hero video — append to styles.css when going live (pending Lynn's approval) */
+.hero-bg-video { background-image: none; animation: none; background: #1E1D1C; }
+.hero-bg-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-vignette { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 46% 52% at 50% 46%, rgba(14,13,12,.72) 0%, rgba(14,13,12,.45) 55%, rgba(14,13,12,0) 100%); }
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-video video { display: none; }
+  .hero-bg-video { background: #1E1D1C url(media/lynnfernando_goldsand_poster.jpg) center/cover; }
 }

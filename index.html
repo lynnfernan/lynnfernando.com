@@ -15,17 +15,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary SEO -->
-  <title>Lynn Fernando | Brand & Commercialization Architect | CEO of REV Global</title>
-  <meta name="description" content="Lynn Fernando is a Brand & Commercialization Architect who uses AI to build, scale, and commercialize businesses. CEO & Principal of REV Global and Co-Founder of the Ayana Foundation. Former Disney and Amazon operator." />
-  <meta name="keywords" content="Lynn Fernando, REV Global, brand architect, commercialization, AI transformation, brand strategy, business commercialization, Ayana Foundation, investor, private equity, real estate, women founders, CEO" />
+  <title>Lynn Fernando | Brand and Commercialization Consultant | Founder of Maliguna and Aura Wellness | M&amp;A Advisory</title>
+  <meta name="description" content="Lynn Fernando is a Brand & Commercialization Architect, founder of Maliguna and Aura Wellness, and M&A advisor through REV Global. Former Disney and Amazon." />
+  <meta name="keywords" content="Lynn Fernando, Maliguna, M&A advisory, REV Global, brand architect, commercialization, mergers and acquisitions, founder, Ayana Foundation, private equity" />
   <meta name="author" content="Lynn Fernando" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://lynnfernando.com/" />
 
   <!-- Open Graph (LinkedIn, Facebook, iMessage previews) -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Lynn Fernando | Brand & Commercialization Architect" />
-  <meta property="og:description" content="Brand & Commercialization Architect using AI to build, scale, and commercialize businesses. CEO of REV Global. Co-Founder of the Ayana Foundation. Investor and philanthropist." />
+  <meta property="og:title" content="Lynn Fernando | Brand and Commercialization Consultant" />
+  <meta property="og:description" content="Brand & Commercialization Architect. Founder of Maliguna and Aura Wellness. M&A advisory through REV Global." />
   <meta property="og:url" content="https://lynnfernando.com/" />
   <meta property="og:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -36,64 +36,136 @@
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Lynn Fernando | Brand & Commercialization Architect" />
-  <meta name="twitter:description" content="Brand & Commercialization Architect using AI to build, scale, and commercialize businesses. CEO of REV Global. Co-Founder of Ayana Foundation." />
+  <meta name="twitter:title" content="Lynn Fernando | Brand and Commercialization Consultant" />
+  <meta name="twitter:description" content="Brand & Commercialization Architect. Founder of Maliguna and Aura Wellness. M&A advisory through REV Global." />
   <meta name="twitter:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
 
-  <!-- Structured Data: Person (AI search / Google Knowledge Panel) -->
+  <!-- Structured Data: Person entity + site (Knowledge Panel / AI search signals) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Lynn Fernando",
-    "url": "https://lynnfernando.com",
-    "image": "https://lynnfernando.com/images/lynn-fernando.jpg",
-    "jobTitle": "CEO & Principal",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "REV Global",
-      "url": "https://revglobalinc.com"
-    },
-    "description": "Lynn Fernando is a Brand & Commercialization Architect who uses AI to build, scale, and commercialize businesses. Former Fortune 100 operator at Disney and Amazon. Co-CEO of REV Global and Co-Founder of the Ayana Foundation.",
-    "sameAs": [
-      "https://www.linkedin.com/in/lynnfernando/",
-      "https://www.instagram.com/lynnfernandoofficial"
-    ],
-    "knowsAbout": [
-      "Private Equity",
-      "Real Estate Investment",
-      "AI Transformation",
-      "Brand Architecture",
-      "Business Commercialization",
-      "Women Entrepreneurship",
-      "Venture Capital",
-      "Digital Transformation"
-    ],
-    "alumniOf": [
-      { "@type": "Organization", "name": "Disney" },
-      { "@type": "Organization", "name": "Amazon" }
-    ],
-    "founder": {
-      "@type": "Organization",
-      "name": "Ayana Foundation",
-      "url": "https://ayana.org"
-    }
-  }
-  </script>
-
-  <!-- Structured Data: WebSite -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Lynn Fernando",
-    "url": "https://lynnfernando.com",
-    "description": "Official website of Lynn Fernando — Brand & Commercialization Architect, investor, and philanthropist.",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://lynnfernando.com/?s={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://lynnfernando.com/#person",
+        "name": "Lynn Fernando",
+        "alternateName": ["Lynn Fernando Official"],
+        "url": "https://lynnfernando.com/",
+        "mainEntityOfPage": {
+          "@type": "ProfilePage",
+          "@id": "https://lynnfernando.com/about.html"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://lynnfernando.com/images/lynn-fernando.jpg",
+          "contentUrl": "https://lynnfernando.com/images/lynn-fernando.jpg",
+          "caption": "Lynn Fernando"
+        },
+        "jobTitle": [
+          "Brand and Commercialization Consultant",
+          "Founder of Maliguna",
+          "Founder of Aura Wellness",
+          "M&A Advisor",
+          "CEO & Principal of REV Global",
+          "Co-Founder of the Ayana Foundation"
+        ],
+        "description": "Lynn Fernando is a Brand & Commercialization Architect, founder of Maliguna and Aura Wellness, and M&A advisor through REV Global. She sits as a fractional marketing and commercial executive for several portfolio companies. Former Fortune 100 operator at Disney and Amazon. She co-invests through REV Global SPVs and Opportunity Zone funds.",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://revglobalinc.com/#organization",
+          "name": "REV Global",
+          "url": "https://revglobalinc.com",
+          "sameAs": ["https://revglobalinc.com"]
+        },
+        "affiliation": [
+          {
+            "@type": "Organization",
+            "name": "Maliguna",
+            "url": "https://maliguna.com"
+          },
+          {
+            "@type": "Organization",
+            "name": "Aura Wellness",
+            "url": "https://wellnessbyaura.com"
+          },
+          {
+            "@type": "Organization",
+            "name": "Ayana Foundation",
+            "url": "https://ayana.org"
+          }
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Michigan",
+          "url": "https://umich.edu"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/lynnfernando/",
+          "https://www.instagram.com/lynnfernandoofficial",
+          "https://revglobalinc.com",
+          "https://maliguna.com",
+          "https://ayana.org",
+          "https://wellnessbyaura.com"
+        ],
+        "knowsAbout": [
+          "Brand Architecture",
+          "Business Commercialization",
+          "AI Transformation",
+          "Private Equity",
+          "Real Estate Investment",
+          "Capital Formation",
+          "Women Entrepreneurship",
+          "M&A Advisory",
+          "Digital Transformation",
+          "Wellness and Longevity"
+        ],
+        "hasOccupation": [
+          {
+            "@type": "Occupation",
+            "name": "Brand and Commercialization Consultant",
+            "occupationLocation": {
+              "@type": "Country",
+              "name": "United States"
+            }
+          },
+          {
+            "@type": "Occupation",
+            "name": "Chief Executive Officer",
+            "occupationLocation": {
+              "@type": "Country",
+              "name": "United States"
+            }
+          }
+        ],
+        "nationality": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://lynnfernando.com/#website",
+        "name": "Lynn Fernando",
+        "url": "https://lynnfernando.com/",
+        "description": "Official website of Lynn Fernando. Brand & Commercialization Architect, investor, and philanthropist.",
+        "publisher": { "@id": "https://lynnfernando.com/#person" },
+        "inLanguage": "en-US",
+        "about": { "@id": "https://lynnfernando.com/#person" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://lynnfernando.com/#webpage",
+        "url": "https://lynnfernando.com/",
+        "name": "Lynn Fernando | Brand and Commercialization Consultant",
+        "isPartOf": { "@id": "https://lynnfernando.com/#website" },
+        "about": { "@id": "https://lynnfernando.com/#person" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://lynnfernando.com/images/lynn-fernando.jpg"
+        },
+        "description": "Official site of Lynn Fernando. Brand & Commercialization Architect, CEO & Principal of REV Global, Co-Founder of the Ayana Foundation."
+      }
+    ]
   }
   </script>
 
@@ -108,7 +180,7 @@
         "name": "Who is Lynn Fernando?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Lynn Fernando is a Brand & Commercialization Architect who uses AI to build, scale, and commercialize businesses. She is the CEO and Principal of REV Global and Co-Founder of the Ayana Foundation. A former Fortune 100 operator at Disney and Amazon, she architects brands and commercializes companies across private equity, AI, real estate, and wellness."
+          "text": "Lynn Fernando is a Brand & Commercialization Architect. She is CEO & Principal of REV Global, founder of Maliguna and Aura Wellness, and Co-Founder of the Ayana Foundation. She sits as a fractional marketing and commercial executive for several portfolio companies. Former Fortune 100 operator at Disney and Amazon."
         }
       },
       {
@@ -116,7 +188,7 @@
         "name": "What is REV Global?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "REV Global is a multi-platform ecosystem founded by Lynn Fernando spanning advisory, capital formation, and investor communities. It helps high-growth companies scale through AI transformation, strategic growth, and capital deployment."
+          "text": "REV Global is Lynn Fernando's lower-middle-market M&A advisory firm. Buy-side and sell-side work for operators: commercial thesis, diligence, and the architecture that makes a deal worth owning."
         }
       },
       {
@@ -132,7 +204,7 @@
         "name": "What does Lynn Fernando invest in?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Lynn Fernando invests across private equity and venture, AI and digital infrastructure, real estate (STR, MTR, development, Opportunity Zones), and wellness and longevity sectors."
+          "text": "Lynn Fernando co-invests through REV Global special purpose vehicles and Qualified Opportunity Zone funds. She also keeps a personal book across real estate, early-stage operators, and wellness. Accredited access is through REV Global. Inbound deals arrive by warm introduction."
         }
       }
     ]
@@ -158,21 +230,31 @@
   <!-- NAV -->
   <nav class="nav" id="nav">
     <div class="nav-inner">
+      <div class="nav-brand">
       <a href="#home" class="nav-logo">
         <img src="images/lf-logo.png" alt="Lynn Fernando" class="nav-logo-img" />
       </a>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/lynnfernandoofficial" class="nav-social-link" target="_blank" rel="me noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.6"/><circle cx="17.35" cy="6.65" r="1.05" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lynnfernando/" class="nav-social-link" target="_blank" rel="me noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S.02 4.88.02 3.5 1.14 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.25h4.56V23H.22V8.25zM8.34 8.25h4.37v2.01h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V23h-4.56v-6.55c0-1.56-.03-3.57-2.18-3.57-2.18 0-2.51 1.7-2.51 3.46V23H8.34V8.25z"/></svg>
+        </a>
+      </div>
+      </div>
       <button class="nav-toggle" id="navToggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
+        <li><a href="/about.html">About</a></li>
         <li><a href="/services/">Services</a></li>
         <li><a href="/enterprise/">Enterprise</a></li>
-        <li><a href="#speaking">Speaking</a></li>
         <li><a href="#platform">Platform</a></li>
         <li><a href="/invest.html">Invest</a></li>
         <li><a href="/resources/">Resources</a></li>
-        <li><a href="#manifesto">Manifesto</a></li>
-        <li><a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" class="nav-cta" target="_blank" rel="noopener">Book a Consultation</a></li>
+        <li><a href="/the-commercial-os.html">The Commercial OS</a></li>
+        <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
       </ul>
     </div>
   </nav>
@@ -185,24 +267,67 @@
       <div class="hero-logo-wrap">
         <img src="images/lf-logo.png" alt="Lynn Fernando" class="hero-logo" />
       </div>
-      <p class="hero-eyebrow">Commercial Architect · Investor · Philanthropist</p>
+      <p class="hero-eyebrow">Brand &amp; Commercialization Architect · Founder, Maliguna &amp; Aura Wellness · M&amp;A Advisory, REV Global</p>
       <h1 class="hero-headline">
         <span class="hero-rotate-line active">Building Empires.</span>
         <span class="hero-rotate-line"><em>Creating Access.</em></span>
         <span class="hero-rotate-line">Redefining Wealth.</span>
       </h1>
       <p class="hero-sub">
-        Lynn Fernando architects the partnerships, channels, and AI-powered revenue infrastructure that turns growth-stage operators into market leaders. Former Disney and Amazon operator. CEO of REV Global.
+        I help operators fix the commercial system behind the brand. I run M&amp;A advisory through REV Global, sit as a fractional marketing and commercial executive for several portfolio companies, and I am founding Maliguna and Aura Wellness. Former Disney and Amazon.
       </p>
       <div class="hero-ctas">
-        <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" class="btn btn-primary" target="_blank" rel="noopener">Book a Consultation</a>
-        <a href="/services/" class="btn btn-outline">See Services</a>
-        <a href="#platform" class="btn btn-ghost">Join the Network</a>
+        <a href="/about.html" class="btn btn-primary">About Lynn</a>
+        <a href="/resources/" class="btn btn-outline">See the Work</a>
+        <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" class="btn btn-ghost" target="_blank" rel="noopener">Book a Conversation</a>
       </div>
     </div>
     <div class="hero-scroll-indicator">
       <span>Scroll</span>
       <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MALIGUNA + M&A -->
+  <section class="now-building" id="now-building">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 36px; padding-top: 72px;">
+        <span class="label">Also leading</span>
+        <h2>Founder. <em>Advisor on the deal.</em></h2>
+      </div>
+      <style>
+        @media (min-width: 901px) {
+          .now-building-grid--four { grid-template-columns: 1fr 1fr; }
+          .now-building-grid--four .now-card:nth-child(2n) { border-right: none; }
+          .now-building-grid--four .now-card:nth-child(-n+2) { border-bottom: 1px solid var(--border-subtle); }
+        }
+      </style>
+      <div class="now-building-grid now-building-grid--four">
+        <article class="now-card">
+          <span class="now-card__tag">Founder</span>
+          <h3>Maliguna</h3>
+          <p>Escape. Rejuvenate. Belong. A fractional lifestyle club I am building with a small founder table: place, recovery, and a way back. Not a hotel. Not a timeshare.</p>
+          <a href="https://maliguna.com" class="btn btn-primary" target="_blank" rel="noopener">Visit Maliguna</a>
+        </article>
+        <article class="now-card">
+          <span class="now-card__tag">Founder</span>
+          <h3>Aura Wellness</h3>
+          <p>AI wellness that turns one named job into a protocol you can actually run. Sleep, energy, stress. You still decide. Not another supplement stack.</p>
+          <a href="https://wellnessbyaura.com" class="btn btn-primary" target="_blank" rel="noopener">Visit Aura</a>
+        </article>
+        <article class="now-card">
+          <span class="now-card__tag">M&amp;A Advisory</span>
+          <h3>REV Global</h3>
+          <p>Buy-side and sell-side work for operators and lower-middle-market companies. Commercial thesis, diligence, and the architecture that makes a deal worth owning.</p>
+          <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" class="btn btn-outline" target="_blank" rel="noopener">Talk M&amp;A</a>
+        </article>
+        <article class="now-card">
+          <span class="now-card__tag">Co-Founder &amp; Board President</span>
+          <h3>Ayana Foundation</h3>
+          <p>A 501(c)(3) I co-founded to elevate high-growth women-led startups through founder development, trusted community, and real access to funding. Introductions, practical tools, and a community that keeps showing up.</p>
+          <a href="https://ayana.org" class="btn btn-primary" target="_blank" rel="noopener">Visit Ayana</a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -214,7 +339,7 @@
       <div class="section-header">
         <span class="label">Commercial Architecture</span>
         <h2>Build the Rooms.<br /><em>Architect the Revenue.</em></h2>
-        <p class="section-desc">I work with operators who've hit the ceiling of what their current network and channels can produce. I bring the institutional playbook from 15 years at Disney and Amazon, powered by AI, so growth doesn't require Fortune 100 headcount.</p>
+        <p class="section-desc">When everyone can build, selling is the hard part. I work with operators who need a commercial system: who approves, what gets priced, and what reaches a customer. Agents can do the volume. You still own the judgment.</p>
       </div>
 
       <!-- Services -->
@@ -224,13 +349,13 @@
           <div class="advisory-service__icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
           </div>
-          <h3>Commercialization Engine</h3>
-          <p>Turn your product, service, or expertise into a revenue machine. Lynn builds AI-powered commercialization systems, from pipeline intelligence and deal velocity to customer lifetime value expansion, that compress sales cycles and increase deal size without adding headcount.</p>
+          <h3>Treat GTM like a product</h3>
+          <p>Name the job. Name who approves. Build the pack the team reviews. Go-to-market gets an owner and a next step, the same way a product does. Agents do the volume. The human layer stays on the number.</p>
           <ul class="advisory-service__list">
-            <li>AI-powered sales automation & pipeline systems</li>
-            <li>Go-to-market strategy & commercialization roadmap</li>
-            <li>Pricing architecture + upsell & expansion revenue</li>
-            <li>Customer retention & LTV acceleration</li>
+            <li>GTM with an owner, a next step, and a review cadence</li>
+            <li>Who approves, what gets priced, what reaches a customer</li>
+            <li>Partnership and channel architecture</li>
+            <li>Pricing and expansion without adding headcount</li>
           </ul>
         </div>
 
@@ -239,13 +364,13 @@
           <div class="advisory-service__icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
           </div>
-          <h3>Brand Architecture & Market Positioning</h3>
-          <p>Your brand is the foundation everything commercializes on top of. Lynn architects brand positioning, messaging systems, and AI-powered marketing infrastructure that generate high-quality demand, personalize at scale, and position you as the category leader.</p>
+          <h3>The CMO seat is two jobs</h3>
+          <p>One is the brand-and-demand leader who makes people care. The other is the commercial architect who designs the system the agents run inside. Most companies hire for the first job and hope the second sorts itself out.</p>
           <ul class="advisory-service__list">
-            <li>Brand positioning & messaging architecture</li>
-            <li>AI content & campaign infrastructure</li>
-            <li>Audience segmentation & predictive targeting</li>
-            <li>Automated nurture & conversion sequences</li>
+            <li>Brand positioning and the story people actually repeat</li>
+            <li>Demand that has somewhere real to land</li>
+            <li>Messaging agents can run without going off-brief</li>
+            <li>The approval pack: what ships, what waits</li>
           </ul>
         </div>
 
@@ -254,13 +379,13 @@
           <div class="advisory-service__icon">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
           </div>
-          <h3>AI Infrastructure & Scale Readiness</h3>
-          <p>Most companies are operating on infrastructure built for a different era. Lynn audits your tech stack, operations, and workflows, then architects the AI infrastructure that reduces overhead, eliminates bottlenecks, and positions the business for scale or exit at a premium multiple.</p>
+          <h3>Agents with a human still on the number</h3>
+          <p>I install the human layer around the agents. One named job. One person still on the number. One pack to review. Volume without losing judgment, and a system a buyer can actually see.</p>
           <ul class="advisory-service__list">
-            <li>Tech stack audit & AI infrastructure roadmap</li>
-            <li>AI workflow integration across departments</li>
-            <li>Operational efficiency & margin expansion</li>
-            <li>Exit readiness & EBITDA optimization</li>
+            <li>One named job per agent, not twenty bots</li>
+            <li>Approval packs the operator actually reads</li>
+            <li>Workflow that cuts overhead and keeps the decision</li>
+            <li>Scale or exit with a commercial system in place</li>
           </ul>
         </div>
       </div>
@@ -271,7 +396,7 @@
           <span class="label">Commercial Architecture Services</span>
           <h3>Stop leaving revenue <em>on the table.</em></h3>
         </div>
-        <p class="advisory-pricing__subtitle">Three engagements. Each one builds the commercial infrastructure: partnerships, channels, and the AI-powered revenue systems most operators can't access alone.</p>
+        <p class="advisory-pricing__subtitle">Three engagements. Each one installs the commercial system: who sells, who approves, and what the agents are allowed to do.</p>
 
         <!-- Credibility stats -->
         <div class="commercial-stats">
@@ -322,7 +447,7 @@
               <div>
                 <span class="advisory-tier__label">Tier 2</span>
                 <h4 class="advisory-tier__name">The Revenue Architecture</h4>
-                <p class="advisory-tier__desc">Full commercial buildout: partnership strategy, channel development, and AI-powered go-to-market execution, built and running inside your business.</p>
+                <p class="advisory-tier__desc">Full commercial buildout: partnership strategy, channel development, and go-to-market treated like a product, running inside your business with a human still on the number.</p>
               </div>
               <span class="advisory-tier__toggle">+</span>
             </div>
@@ -333,7 +458,7 @@
                 <li>Commercial Audit included</li>
                 <li>Partnership identification and outreach framework</li>
                 <li>Channel and distribution strategy built</li>
-                <li>3–5 AI systems live across marketing, sales, and pipeline</li>
+                <li>Named agents live on sales, marketing, and pipeline, with a human still on the number</li>
                 <li>Team training, SOPs, 30-day support</li>
               </ul>
               <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" target="_blank" rel="noopener" class="btn btn-primary advisory-tier__cta">Get Started →</a>
@@ -346,7 +471,7 @@
               <div>
                 <span class="advisory-tier__label">Tier 3</span>
                 <h4 class="advisory-tier__name">The Embedded Architect</h4>
-                <p class="advisory-tier__desc">Lynn in your corner every month: opening doors, negotiating deals, and building the AI-powered commercial infrastructure your competitors can't replicate.</p>
+                <p class="advisory-tier__desc">Lynn in your corner every month: opening doors, negotiating deals, and running the commercial system, including the agents and the approval packs.</p>
               </div>
               <span class="advisory-tier__toggle">+</span>
             </div>
@@ -356,7 +481,7 @@
               <ul class="advisory-tier__list">
                 <li>Active partnership development and deal negotiation</li>
                 <li>Direct access to Lynn's network and relationships</li>
-                <li>2 new AI revenue systems shipped per month</li>
+                <li>Named agents and approval packs shipped each month</li>
                 <li>Monthly performance reviews with revenue attribution</li>
                 <li>Unlimited advisory access, 48-hour response SLA</li>
               </ul>
@@ -430,7 +555,7 @@
           <div class="advisory-case__divider"></div>
           <div class="advisory-case__work">
             <div class="advisory-case__work-label">The Work</div>
-            <p>Lynn mapped the full revenue cycle and deployed an AI-powered SDR system that automated prospecting, personalized outreach at scale, and maintained deal follow-up with zero human overhead. A revenue intelligence layer was layered on top to score leads, flag stalled deals, and surface upsell opportunities in real time.</p>
+            <p>Lynn mapped the full revenue cycle and stood up agents on prospecting, outreach, and follow-up, with a human still on the number. A revenue layer on top scored leads, flagged stalled deals, and surfaced upsells the operator could actually approve.</p>
           </div>
           <div class="advisory-case__results">
             <div class="advisory-case__result">
@@ -488,8 +613,8 @@
     </div>
   </section>
 
-  <!-- SPEAKING -->
-  <section class="speaking" id="speaking">
+  <!-- SPEAKING (paused 2026-08-31 while FT search: keep page, hide from site) -->
+  <section class="speaking" id="speaking" hidden>
     <div class="container">
       <div class="section-header">
         <span class="label">Speaking & Media</span>
@@ -502,7 +627,7 @@
         <div class="talk-card">
           <span class="talk-tag">Keynote · 45–60 min</span>
           <h3>From Employee to Empire Builder</h3>
-          <p>The exit nobody prepares you for: the identity shift, tactical pivots, and mental rewiring required to go from earning a seat at someone else's table to building your own. Drawn from Lynn's exits from Disney and Amazon.</p>
+          <p>What Disney and Amazon taught her about peak, franchise, and partnership cadence — and how she uses that playbook to build commercial systems that last. For leaders who want Fortune 100 operating muscle with ownership of the work.</p>
         </div>
         <div class="talk-card">
           <span class="talk-tag">Keynote · 45–60 min</span>
@@ -550,12 +675,12 @@
             Lynn Fernando is a Brand & Commercialization Architect with a track record of building, scaling, and transforming businesses across industries.
           </p>
           <p>
-            Her career began inside Fortune 100 companies like Disney and Amazon, where she developed deep expertise in brand, growth, and digital transformation. But she quickly realized she wasn't meant to operate within systems. She was meant to build them.
+            Her career began inside Fortune 100 companies like Disney and Amazon, where she developed deep expertise in brand, growth, and digital transformation. She learned how those systems run at scale — peak calendars, partnerships, brand and commercial growth as one mandate — and she still builds them.
           </p>
           <p>
             Today, Lynn leads REV Global as CEO & Principal, working with founders, investors, and institutions to architect their brands, commercialize with AI, and unlock generational wealth.
           </p>
-          <a href="#about" class="btn btn-outline">Read Full Story →</a>
+          <a href="/about.html" class="btn btn-outline">Read Full Story →</a>
         </div>
         <div class="about-preview-stats">
           <div class="stat-card">
@@ -586,29 +711,36 @@
         <span class="label">The Platform</span>
         <h2>Not a Business.<br /><em>An Ecosystem.</em></h2>
         <p class="section-desc">
-          Lynn operates at the intersection of capital, advisory, and community, through a vertically integrated platform designed to scale companies, deploy capital, and build lasting value.
+          Founder of Maliguna and Aura Wellness. M&amp;A and commercial advisory through REV Global. Rooms for women founders around that.
         </p>
       </div>
       <div class="platform-grid">
+        <div class="platform-card platform-card-highlight">
+          <div class="platform-card-tag">Founder</div>
+          <h3>Maliguna</h3>
+          <p>Fractional lifestyle club. Escape. Rejuvenate. Belong. Place as part of the operating system, not a vacation week.</p>
+          <a href="https://maliguna.com" class="platform-card-link" target="_blank" rel="noopener">Visit Maliguna →</a>
+          <div class="platform-card-line"></div>
+        </div>
+        <div class="platform-card platform-card-highlight">
+          <div class="platform-card-tag">Founder</div>
+          <h3>Aura Wellness</h3>
+          <p>AI wellness platform. One named protocol. Sleep, energy, stress. You still decide.</p>
+          <a href="https://wellnessbyaura.com" class="platform-card-link" target="_blank" rel="noopener">Visit Aura →</a>
+          <div class="platform-card-line"></div>
+        </div>
         <div class="platform-card">
-          <div class="platform-card-tag">Advisory & Growth</div>
+          <div class="platform-card-tag">M&amp;A Advisory</div>
           <h3>REV Global</h3>
-          <p>Advisory, AI transformation, and growth acceleration for high-impact companies.</p>
+          <p>M&amp;A advisory, commercial architecture, and AI transformation for operators and portcos.</p>
           <a href="https://revglobalinc.com" class="platform-card-link" target="_blank" rel="noopener">Visit REV Global →</a>
           <div class="platform-card-line"></div>
         </div>
         <div class="platform-card">
-          <div class="platform-card-tag">Capital & Investments</div>
-          <h3>REV Capital</h3>
-          <p>Private equity, real estate, and alternative investments deploying capital into high-leverage opportunities.</p>
-          <a href="https://revglobalinc.com" class="platform-card-link" target="_blank" rel="noopener">Visit REV Capital →</a>
-          <div class="platform-card-line"></div>
-        </div>
-        <div class="platform-card">
-          <div class="platform-card-tag">Wellness &amp; SPV</div>
-          <h3>Aura</h3>
-          <p>AI-powered wellness platform anchoring a direct investment thesis in the wellness and longevity sector.</p>
-          <a href="https://wellnessbyaura.com" class="platform-card-link" target="_blank" rel="noopener">Visit Aura →</a>
+          <div class="platform-card-tag">REV Global</div>
+          <h3>Co-invest</h3>
+          <p>Co-invest through REV Global special purpose vehicles and Opportunity Zone funds. Accredited access. Warm introductions only for inbound deals.</p>
+          <a href="/invest.html" class="platform-card-link">Co-invest with Lynn →</a>
           <div class="platform-card-line"></div>
         </div>
         <div class="platform-card platform-card-highlight">
@@ -638,7 +770,7 @@
         <div class="pillar">
           <span class="pillar-number">02</span>
           <h3>Invests</h3>
-          <p>Deploys capital into high-growth and cash-flowing assets across private equity, real estate, AI infrastructure, and defense.</p>
+          <p>Co-invests through REV Global SPVs and Opportunity Zone funds, and keeps a personal book across real estate, early-stage operators, and wellness.</p>
         </div>
         <div class="pillar">
           <span class="pillar-number">03</span>
@@ -657,31 +789,24 @@
           <span class="label">Investment Focus</span>
           <h2>Where Capital<br /><em>Creates Legacy.</em></h2>
           <p>
-            Lynn deploys capital across two tracks: institutional structures through REV Capital, and a direct personal portfolio. Deals reach her through introductions, not inboxes.
+            Lynn co-invests through REV Global special purpose vehicles and Opportunity Zone funds, and keeps a direct personal portfolio. Deals reach her through introductions, not inboxes.
           </p>
           <a href="/invest.html" class="btn btn-primary">View Investment Criteria →</a>
         </div>
         <div class="investments-right">
-          <div class="investment-group-label">Institutional · REV Capital</div>
+          <div class="investment-group-label">Co-invest · REV Global</div>
           <div class="investment-item">
             <div class="investment-dot"></div>
             <div>
               <h4>Special Purpose Vehicles (SPVs)</h4>
-              <p>Co-investment and syndication structures for qualified investors entering high-conviction deals.</p>
+              <p>Co-investment structures for verified accredited investors entering high-conviction deals alongside Lynn.</p>
             </div>
           </div>
           <div class="investment-item">
             <div class="investment-dot"></div>
             <div>
               <h4>Qualified Opportunity Zone Funds (QOZFs)</h4>
-              <p>Real estate development and operating businesses in designated Opportunity Zones. Tax-advantaged structures under IRC § 1400Z-2.</p>
-            </div>
-          </div>
-          <div class="investment-item">
-            <div class="investment-dot"></div>
-            <div>
-              <h4>Oil & Gas Direct Participation</h4>
-              <p>Direct participation programs with intangible drilling cost (IDC) deductions for accredited investors.</p>
+              <p>Real estate and operating businesses in designated Opportunity Zones. Accredited access through REV Global.</p>
             </div>
           </div>
           <div class="investment-group-label investment-group-label--second">Personal Portfolio</div>
@@ -744,7 +869,7 @@
     <div class="container">
       <div class="resources-header">
         <div>
-          <span class="label">AI Tools & Guides</span>
+          <span class="label">The Library</span>
           <h2 class="resources-title">Resources for <em>Serious Leaders.</em></h2>
         </div>
         <a href="resources/index.html" class="btn btn-ghost" target="_blank" rel="noopener">View All</a>
@@ -753,39 +878,66 @@
       <div class="resources-list">
 
         <!-- LATEST-ARTICLES-START -->
-        <div class="resources-group-label">Latest Articles</div>
+        <div class="resources-group-label">Start Here</div>
         <div class="resources-latest-grid">
 
-          <a href="resources/ai-marketing-revenue-stack.html" class="resource-article-card resource-article-card--featured" target="_blank" rel="noopener">
+          <a href="resources/taking-a-brand-into-retail-tiktok-shop-amazon.html" class="resource-article-card resource-article-card--featured" target="_blank" rel="noopener">
             <div class="resource-article-card__inner">
               <div class="resource-article-card__meta">
                 <span class="resource-article-card__new">New</span>
-                <span class="resource-article-card__cat">AI &amp; Marketing</span>
-                <span class="resource-article-card__date">May 18, 2026</span>
+                <span class="resource-article-card__cat">Retail &amp; Marketplace</span>
               </div>
-              <h3 class="resource-article-card__title">My AI Stack for Marketing, Sales, and <em>Revenue</em></h3>
-              <p class="resource-article-card__desc">The tools I actually use every week to generate leads, write content, run outreach, and grow revenue. Organized by business outcome, not by category.</p>
+              <h3 class="resource-article-card__title">Taking a Brand into Retail, TikTok Shop, or <em>Amazon</em></h3>
+              <p class="resource-article-card__desc">I've been thinking about what founders actually mean when they say they're going retail, launching on Amazon, or standing up a TikTok Shop. Notes from Disney, Amazon Fashion, and the CPG seat I sit in now.</p>
             </div>
             <span class="resource-article-card__cta">Read Now →</span>
           </a>
 
-          <a href="resources/empowering-women-in-finance-through-ai-driven-solutions-driving-change.html" class="resource-article-card" target="_blank" rel="noopener">
-            <div class="resource-article-card__meta">
-              <span class="resource-article-card__cat">Women in Business</span>
-              <span class="resource-article-card__date">May 6, 2026</span>
+          <a href="resources/choosing-land-without-the-ranch.html" class="resource-article-card resource-article-card--featured" target="_blank" rel="noopener">
+            <div class="resource-article-card__inner">
+              <div class="resource-article-card__meta">
+                <span class="resource-article-card__new">New</span>
+                <span class="resource-article-card__cat">Wellness &amp; Land</span>
+              </div>
+              <h3 class="resource-article-card__title">Choosing Land Without Buying the <em>Ranch</em></h3>
+              <p class="resource-article-card__desc">Drake bought a Texas ranch. A farm reel went viral. Founders mix up three jobs when they say they want land. Name yours, then take the matching next step.</p>
             </div>
-            <h3 class="resource-article-card__title">Empowering Women in Finance Through AI-Driven Solutions <em>Driving Change</em></h3>
-            <p class="resource-article-card__desc">AI solutions empowering women in finance to make informed decisions.</p>
             <span class="resource-article-card__cta">Read Now →</span>
           </a>
 
-          <a href="resources/the-philanthropy-playbook-how-to-give-strategically-without-losing-you.html" class="resource-article-card" target="_blank" rel="noopener">
+          <a href="resources/proper-hundred-longevity-brain-resilience-santa-monica.html" class="resource-article-card" target="_blank" rel="noopener">
             <div class="resource-article-card__meta">
-              <span class="resource-article-card__cat">Philanthropy &amp; Social Impact</span>
-              <span class="resource-article-card__date">April 24, 2026</span>
+              <span class="resource-article-card__cat">Wellness &amp; Longevity</span>
             </div>
-            <h3 class="resource-article-card__title">The Philanthropy Playbook: How to Give Strategically Without Losing Your <em>Mind</em></h3>
-            <p class="resource-article-card__desc">Most philanthropists give reactively. Strategic giving treats your philanthropy like a portfolio: diversified, measured, and aligned with real change.</p>
+            <h3 class="resource-article-card__title">What the Proper Hundred Speaker Series Taught Me About <em>Brain Resilience</em></h3>
+            <p class="resource-article-card__desc">An evening in Santa Monica that reminded me a sharp, resilient mind is something we get to build, one small daily habit at a time.</p>
+            <span class="resource-article-card__cta">Read Now →</span>
+          </a>
+
+          <a href="resources/la-tech-week-2026-women-founders-ai-impact.html" class="resource-article-card" target="_blank" rel="noopener">
+            <div class="resource-article-card__meta">
+              <span class="resource-article-card__cat">Women Founders</span>
+            </div>
+            <h3 class="resource-article-card__title">The Best Week in Years to Start a <em>Business in LA</em></h3>
+            <p class="resource-article-card__desc">LA Tech Week 2026 and Selena Gomez's Rare Impact Fund Benefit landed in the same week. Put together, they make the case that the cost of building has dropped and the value of meaning has gone up. For women founders, that is an opening.</p>
+            <span class="resource-article-card__cta">Read Now →</span>
+          </a>
+
+          <a href="resources/work-life-balance-is-a-protocol-not-a-weekend.html" class="resource-article-card" target="_blank" rel="noopener">
+            <div class="resource-article-card__meta">
+              <span class="resource-article-card__cat">Wellness &amp; Work Life</span>
+            </div>
+            <h3 class="resource-article-card__title">Work-Life Balance Is a Protocol, <em>Not a Weekend</em></h3>
+            <p class="resource-article-card__desc">Name one job for your body. Pick three things. Run them for a week. How I built Aura as a founder who does not get a spa day.</p>
+            <span class="resource-article-card__cta">Read Now →</span>
+          </a>
+
+          <a href="resources/how-to-hire-your-first-ai-employee.html" class="resource-article-card" target="_blank" rel="noopener">
+            <div class="resource-article-card__meta">
+              <span class="resource-article-card__cat">AI &amp; Commercial</span>
+            </div>
+            <h3 class="resource-article-card__title">How to Hire Your First AI Employee <em>(Without 20 Bots)</em></h3>
+            <p class="resource-article-card__desc">One named job. You still decide. How I hire a tiny staff in Grok Bot and stop being the bottleneck.</p>
             <span class="resource-article-card__cta">Read Now →</span>
           </a>
         </div>
@@ -793,7 +945,7 @@
 
         <div style="text-align:center; padding: 48px 0 8px;">
           <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">
-            Plus guides, tools, and templates on AI, investing, M&amp;A, philanthropy, and speaking.
+            Free guides on AI, founder wellness, commercialization, investing, M&amp;A, and speaking. Pick one. Use it this week.
           </p>
           <a href="resources/" class="btn btn-primary">Browse the Full Library →</a>
         </div>
@@ -802,9 +954,11 @@
     </div>
   </section>
 
-  <!-- MANIFESTO -->
+  <!-- MANIFESTO + ABOUT (entity-visible bio also lives at /about.html) -->
   <section class="manifesto" id="manifesto">
     <div class="manifesto-inner">
+      <!-- paused 2026-08-31 FT search: hide manifesto copy, keep Full Story -->
+      <div hidden class="manifesto-paused">
       <span class="label light">Empire Manifesto</span>
       <div class="manifesto-text">
         <p>I don't believe in playing small.</p>
@@ -818,8 +972,9 @@
         <p class="manifesto-break">This isn't about titles. It's about leverage.<br />This isn't about income. It's about ownership.<br />And this isn't about chasing success. It's about building something that compounds.</p>
         <p class="manifesto-bold manifesto-closing">I'm here to build. To invest. To connect. To open doors.<br /><em>And I'm just getting started.</em></p>
       </div>
+      </div>
 
-      <div class="section-header" style="margin-top:4rem">
+      <div class="section-header" id="about">
         <span class="label light">Full Story</span>
         <h2>From Fortune 100<br /><em>to Empire Builder.</em></h2>
       </div>
@@ -829,7 +984,7 @@
             Lynn Fernando is a Brand & Commercialization Architect with a track record of building, scaling, and transforming businesses across industries. Her career began inside Fortune 100 companies like Disney and Amazon, where she developed deep expertise in brand architecture, partnerships, growth, and commercialization strategy.
           </p>
           <p>
-            But she quickly realized she wasn't meant to operate within systems. She was meant to build them. Today, Lynn leads REV Global as CEO & Principal, alongside her work as Co-Founder of the Ayana Foundation.
+            She learned brand, partnerships, and commercial growth inside those systems. She still builds them. Today she is founding Maliguna and Aura Wellness, leads M&amp;A and commercial advisory as Principal of REV Global, and co-founded the Ayana Foundation.
           </p>
           <p>
             She works with founders, investors, and institutions to architect their brands, commercialize their businesses, and unlock new growth through AI-powered systems.
@@ -840,11 +995,14 @@
             At the same time, she is building her own portfolio across real estate, private equity, and alternative investments, designed to create long-term, generational wealth that compounds for decades.
           </p>
           <p>
-            Beyond business, Lynn is a dedicated mother of two boys, philanthropist, and advocate for women's economic empowerment. Through the Ayana Foundation, she is helping fund and mentor women founders globally, creating access where it has historically been limited.  Lynn received her MBA and undergraduate degrees in Communications and Psychology from The University of Michigan.
+            Beyond business, Lynn is a dedicated mother of two boys, philanthropist, and advocate for women's economic empowerment. Through the Ayana Foundation, she is helping fund and mentor women founders globally, creating access where it has historically been limited. Lynn received her MBA and undergraduate degrees in Communications and Psychology from the University of Michigan.
           </p>
           <blockquote>
             "This isn't about building success. It's about building something that lasts."
           </blockquote>
+          <p style="margin-top:1.5rem">
+            <a href="/about.html" class="btn btn-outline" style="display:inline-block">Official bio &amp; entity page →</a>
+          </p>
         </div>
       </div>
       <div class="credentials">
@@ -852,13 +1010,19 @@
           <span class="cred-icon">▸</span> Former Disney & Amazon Operator
         </div>
         <div class="credential">
-          <span class="cred-icon">▸</span> Brand & Commercialization Architect · CEO & Principal, REV Global
+          <span class="cred-icon">▸</span> Founder, Maliguna and Aura Wellness
+        </div>
+        <div class="credential">
+          <span class="cred-icon">▸</span> Brand &amp; Commercialization Architect · M&amp;A Advisory, REV Global
         </div>
         <div class="credential">
           <span class="cred-icon">▸</span> Multi-Asset Investor: Real Estate, Private Equity, AI
         </div>
         <div class="credential">
           <span class="cred-icon">▸</span> Co-Founder, Ayana Foundation
+        </div>
+        <div class="credential">
+          <span class="cred-icon">▸</span> MBA, University of Michigan
         </div>
       </div>
     </div>
@@ -891,55 +1055,97 @@
     </div>
   </section>
 
+  <!-- STAY CONNECTED — dual paths -->
+  <section class="stay-connected" id="signup">
+    <div class="container">
+      <div class="section-header light">
+        <span class="label light">Stay close</span>
+        <h2>Pick the path that fits<br /><em>where you are.</em></h2>
+        <p class="section-desc" style="color:var(--text-light)">
+          Warm, useful notes. No noise. Unsubscribe anytime.
+        </p>
+      </div>
+      <div class="stay-connected-grid">
+        <a class="stay-card" href="https://wellnessbyaura.com" target="_blank" rel="noopener">
+          <span class="stay-card__label">Aura Wellness</span>
+          <h3 class="stay-card__title">Wellness tips &amp; protocols</h3>
+          <p class="stay-card__desc">
+            Stress, sleep, recovery, and personalized protocol thinking for real life. Built for operators who still need capacity.
+          </p>
+          <span class="stay-card__cta">Get wellness tips →</span>
+        </a>
+        <a class="stay-card" href="https://revglobalinc.com" target="_blank" rel="noopener">
+          <span class="stay-card__label">REV Global</span>
+          <h3 class="stay-card__title">REV Insights newsletter</h3>
+          <p class="stay-card__desc">
+            Monthly notes on growth, capital, M&amp;A, tax-advantaged structures, and AI value creation for operators and investors.
+          </p>
+          <span class="stay-card__cta">Join REV Insights →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="container">
       <div class="contact-grid">
         <div class="contact-left">
           <span class="label light">Get In Touch</span>
-          <h2>Let's Build<br /><em>Together.</em></h2>
+          <h2>Let's talk about<br /><em>what you're building.</em></h2>
           <p>
-            Whether you're a founder looking to scale, an investor seeking alignment, or a partner ready to co-create, Lynn is actively building relationships with people who move with intention.
+            Whether you need a commercial reset, advisory work, or a conversation, I keep this simple: tell me what you're working on and we'll see if there's a fit.
           </p>
           <div class="contact-options">
             <div class="contact-option">
-              <strong>Investors & Partners</strong>
-              <p>Explore capital deployment and co-investment opportunities across the platform.</p>
+              <strong>Commercial and advisory work</strong>
+              <p>Commercial Audit, revenue architecture, The Commercial OS, More Living, or a commercial leadership conversation. <a href="/the-commercial-os.html" style="color:var(--gold-light)">OS waitlist →</a> · <a href="/more-living.html" style="color:var(--gold-light)">More Living →</a> · <a href="/commercial-audit-landing.html" style="color:var(--gold-light)">Audit →</a></p>
             </div>
             <div class="contact-option">
-              <strong>Brand & Commercialization</strong>
-              <p>Work with Lynn to architect your brand and commercialize with AI.</p>
+              <strong>Investors &amp; partners</strong>
+              <p>Capital, co-investment, and platform conversations via <a href="https://revglobalinc.com" style="color:var(--gold-light)" target="_blank" rel="noopener">REV Global</a>.</p>
             </div>
             <div class="contact-option">
-              <strong>Speaking & Media</strong>
-              <p>Book Lynn for your conference, podcast, or media opportunity.</p>
+              <strong>Wellness / Aura</strong>
+              <p>Protocols and tips for stress, sleep, and recovery at <a href="https://wellnessbyaura.com" style="color:var(--gold-light)" target="_blank" rel="noopener">wellnessbyaura.com</a>.</p>
+            </div>
+            <div class="contact-option" hidden>
+              <strong>Speaking &amp; media</strong>
+              <p>Conferences, podcasts, and rooms that need an operator voice. <a href="#speaking" style="color:var(--gold-light)">Topics above</a>.</p>
             </div>
           </div>
+          <p style="margin-top:28px">
+            <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" class="btn btn-primary" target="_blank" rel="noopener">Book a consultation →</a>
+          </p>
         </div>
         <div class="contact-right">
           <form class="contact-form" id="contactForm" action="https://formspree.io/f/mnjgydbk" method="POST">
             <div class="form-group">
               <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="Your Name" required />
+              <input type="text" id="name" name="name" placeholder="Your name" required />
             </div>
             <div class="form-group">
               <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
             </div>
             <div class="form-group">
               <label for="reason">I'm reaching out about</label>
               <select id="reason" name="reason">
                 <option value="">Select a reason</option>
-                <option value="invest">Investment / Partnership</option>
-                <option value="advisory">Advisory / Consulting</option>
-                <option value="speaking">Speaking / Media</option>
+                <option value="commercial-audit">Commercial Audit / revenue architecture</option>
+                <option value="commercial-os">The Commercial OS waitlist</option>
+                <option value="more-living">More Living / AI walkthrough</option>
+                <option value="commercial-leadership">Commercial leadership / advisory</option>
+                <option value="invest">Investment / partnership</option>
+                <option value="advisory">Advisory conversation</option>
+                <!-- paused FT search: <option value="speaking">Speaking / media</option> -->
                 <option value="ayana">Ayana Foundation</option>
                 <option value="other">Other</option>
               </select>
             </div>
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me about your vision..."></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="What's on your plate right now?"></textarea>
             </div>
             <button type="submit" class="btn btn-primary btn-full">Send Message</button>
           </form>
@@ -954,33 +1160,38 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <span class="footer-logo">LYNN FERNANDO</span>
-          <p>Brand & Commercialization Architect · Investor · Philanthropist</p>
+          <p>Brand &amp; Commercialization Architect · Founder, Maliguna and Aura Wellness · M&amp;A Advisory</p>
           <p class="footer-tagline">Building Empires. Creating Access. Redefining Wealth.</p>
         </div>
         <div class="footer-links">
           <h4>Platform</h4>
           <ul>
-            <li><a href="#platform">REV Global</a></li>
-            <li><a href="#platform">REV Capital</a></li>
-            <li><a href="#platform">Aura</a></li>
-            <li><a href="#platform">Ayana Foundation</a></li>
+            <li><a href="https://maliguna.com" target="_blank" rel="noopener">Maliguna</a></li>
+            <li><a href="https://wellnessbyaura.com" target="_blank" rel="noopener">Aura Wellness</a></li>
+            <li><a href="https://revglobalinc.com" target="_blank" rel="noopener">REV Global</a></li>
+            <li><a href="/invest.html">Co-invest</a></li>
+            <li><a href="https://ayana.org" target="_blank" rel="noopener">Ayana Foundation</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <h4>Navigate</h4>
           <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#speaking">Speaking</a></li>
+            <li><a href="/about.html">About</a></li>
             <li><a href="/invest.html">Investments</a></li>
-            <li><a href="#manifesto">Manifesto</a></li>
+            <li><a href="/the-commercial-os.html">The Commercial OS</a></li>
+            <li><a href="/more-living.html">More Living</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
         <div class="footer-social">
           <h4>Connect</h4>
           <div class="social-links">
-            <a href="https://www.linkedin.com/in/lynnfernando/" class="social-link" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://www.instagram.com/lynnfernandoofficial" class="social-link" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.linkedin.com/in/lynnfernando/" class="social-link" target="_blank" rel="me noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/lynnfernandoofficial" class="social-link" target="_blank" rel="me noopener">Instagram</a>
+            <a href="https://maliguna.com" class="social-link" target="_blank" rel="noopener">Maliguna</a>
+            <a href="https://wellnessbyaura.com" class="social-link" target="_blank" rel="noopener">Aura</a>
+            <a href="https://revglobalinc.com" class="social-link" target="_blank" rel="noopener">REV Global</a>
+            <a href="https://ayana.org" class="social-link" target="_blank" rel="noopener">Ayana</a>
           </div>
         </div>
       </div>
