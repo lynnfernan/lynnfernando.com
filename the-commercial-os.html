@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K1GSKJ25Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K1GSKJ25Q4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Commercial OS | Lynn Fernando</title>
+  <meta name="description" content="A six-week install for founders, executives, and their marketing lead. Brand and demand on one week. AI that still has a number. Waitlist open for the founding cohort." />
+  <link rel="canonical" href="https://lynnfernando.com/the-commercial-os.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Commercial OS | Lynn Fernando" />
+  <meta property="og:description" content="Six weeks. Two seats. One week. Brand and demand on one calendar, with AI that still has a number." />
+  <meta property="og:url" content="https://lynnfernando.com/the-commercial-os.html" />
+  <meta property="og:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+<style>
+    .os-hero { padding: 150px 0 72px; background: var(--black); border-bottom: 1px solid var(--border-subtle); }
+    .os-hero .label { display: block; margin-bottom: 18px; }
+    .os-hero h1 { font-family: var(--font-serif); font-size: clamp(40px, 6vw, 72px); font-weight: 300; line-height: 1.08; max-width: 920px; margin-bottom: 10px; }
+    .os-hero h1 em { font-style: italic; color: var(--gold); }
+    .os-hero__for { font-size: 15px; color: var(--gold-light); margin-bottom: 20px; }
+    .os-hero__sub { max-width: 640px; color: var(--text-light); font-size: 17px; line-height: 1.8; margin-bottom: 28px; }
+    .os-hero__ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .os-section { padding: 80px 0; border-bottom: 1px solid var(--border-subtle); }
+    .os-section--dark { background: var(--dark); }
+    .os-section h2 { font-family: var(--font-serif); font-size: clamp(28px, 4vw, 40px); font-weight: 300; margin-bottom: 18px; }
+    .os-section p, .os-section li { color: var(--text-light); font-size: 16px; line-height: 1.8; }
+    .os-section ul { padding-left: 18px; }
+    .os-section li { margin-bottom: 8px; }
+    .os-narrow { max-width: 760px; }
+    .os-weeks { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 8px; }
+    .os-weeks th, .os-weeks td { text-align: left; padding: 14px 12px; border-bottom: 1px solid var(--border-subtle); vertical-align: top; }
+    .os-weeks th { color: var(--gold); font-weight: 500; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; }
+    .os-weeks td:first-child { color: var(--gold-light); width: 70px; white-space: nowrap; }
+    .os-price { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 28px 0 12px; }
+    .os-price article { background: var(--dark-2); padding: 28px 24px; border: 1px solid var(--border-subtle); }
+    .os-price article.is-hero { border-color: var(--gold); }
+    .os-price .tag { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; display: block; }
+    .os-price strong { display: block; font-family: var(--font-serif); font-size: 32px; font-weight: 400; color: var(--off-white); margin-bottom: 6px; }
+    .os-price span { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+    .os-form { max-width: 560px; }
+    .os-form .form-group { margin-bottom: 16px; }
+    .os-form label { display: block; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+    .os-form input, .os-form select, .os-form textarea {
+      width: 100%; background: var(--dark-2); border: 1px solid var(--border-subtle); color: var(--off-white);
+      padding: 12px 14px; font-family: var(--font-sans); font-size: 15px; border-radius: 0;
+    }
+    .os-form input:focus, .os-form select:focus, .os-form textarea:focus { outline: none; border-color: var(--gold); }
+    .os-form .hp { position: absolute; left: -9999px; }
+    .os-form .note { font-size: 13px; color: var(--text-muted); margin-top: 12px; }
+    .os-form .ok { color: var(--gold-light); font-size: 16px; line-height: 1.7; }
+    .os-form .err { color: #e8a0a0; font-size: 14px; margin-top: 10px; }
+  </style>
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="msapplication-TileImage" content="/images/icon-192.png" />
+  <meta name="msapplication-TileColor" content="#1E1D1C" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://lynnfernando.com/the-commercial-os.html#webpage",
+        "url": "https://lynnfernando.com/the-commercial-os.html",
+        "name": "The Commercial OS | Lynn Fernando",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://lynnfernando.com/#website",
+          "name": "Lynn Fernando",
+          "url": "https://lynnfernando.com/"
+        },
+        "about": {
+          "@id": "https://lynnfernando.com/#person"
+        },
+        "description": "A six-week install for founders, executives, and their marketing lead. Brand and demand on one week. AI that still has a number. Waitlist open for the founding cohort.",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://lynnfernando.com/images/lynn-fernando.jpg"
+        },
+        "inLanguage": "en-US",
+        "breadcrumb": {
+          "@id": "https://lynnfernando.com/the-commercial-os.html#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://lynnfernando.com/the-commercial-os.html#service"
+        }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://lynnfernando.com/the-commercial-os.html#service",
+        "name": "The Commercial OS",
+        "url": "https://lynnfernando.com/the-commercial-os.html",
+        "description": "A six-week install for founders, executives, and their marketing lead. Brand and demand on one week. AI that still has a number. Waitlist open for the founding cohort.",
+        "provider": {
+          "@id": "https://lynnfernando.com/#person"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lynnfernando.com/the-commercial-os.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lynnfernando.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The Commercial OS",
+            "item": "https://lynnfernando.com/the-commercial-os.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <img src="https://tracker.metricool.com/c3po.jpg?hash=46efb82bdcd29f3211fbc72f7022c210" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none" aria-hidden="true"/>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+      <a href="/" class="nav-logo"><img src="/images/lf-monogram.png" alt="Lynn Fernando" class="nav-logo-img" /></a>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/lynnfernandoofficial" class="nav-social-link" target="_blank" rel="me noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.6"/><circle cx="17.35" cy="6.65" r="1.05" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lynnfernando/" class="nav-social-link" target="_blank" rel="me noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S.02 4.88.02 3.5 1.14 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.25h4.56V23H.22V8.25zM8.34 8.25h4.37v2.01h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V23h-4.56v-6.55c0-1.56-.03-3.57-2.18-3.57-2.18 0-2.51 1.7-2.51 3.46V23H8.34V8.25z"/></svg>
+        </a>
+      </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/the-commercial-os.html" class="nav-active">The Commercial OS</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li><a href="#waitlist" class="nav-cta">Join the waitlist</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="os-hero">
+    <div class="container">
+      <span class="label">A six-week install · Founding cohort waitlist</span>
+      <h1>The Commercial <em>OS</em></h1>
+      <p class="os-hero__for">For founders, owners, and the person who actually runs marketing</p>
+      <p class="os-hero__sub">Brand and demand on one week. AI that still has a number. You and your marketing lead sit in the same room and leave with a Monday you can both see.</p>
+      <div class="os-hero__ctas">
+        <a href="#waitlist" class="btn btn-primary">Join the waitlist</a>
+        <a href="#weeks" class="btn btn-ghost">See the six weeks</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="os-section">
+    <div class="container os-narrow">
+      <h2>Two seats. One week.</h2>
+      <p>You bought AI and got more content. Monday still starts in Slack. Marketing is busy. Sales does not use the work. Paid is fighting itself. Nobody can say, on one page, what actually moved.</p>
+      <p style="margin-top:16px;">This is for a small company or a team inside a bigger one: the person who owns the number, and the person who has to ship the work. Founder and marketing lead. Owner and the marketer they hired. GM and the person running campaigns. One seat is allowed. Two seats is the point, because the system fails when only one of you sees it.</p>
+      <p style="margin-top:16px;">If you have a job and you want evenings back, that is not this page. That is <a href="/more-living.html" style="color:var(--gold-light);">More Living</a>. Same four AI jobs. Different room. Built for W-2s.</p>
+    </div>
+  </section>
+
+  <section class="os-section os-section--dark">
+    <div class="container os-narrow">
+      <h2>You leave with</h2>
+      <ul>
+        <li>A one-page diagnosis in your nouns</li>
+        <li>A mandate: I own / we share / not mine</li>
+        <li>A six-number scoreboard and a Monday page nobody is surprised by</li>
+        <li>A stop list, so AI and paid cannot flatten the brand</li>
+        <li>Four AI jobs on a weekly cadence: morning brief, waste watchdog, best-customer drafts, content drafts</li>
+        <li>A 30/60/90 the pair can run without me in the room</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="os-section" id="weeks">
+    <div class="container" style="max-width:860px;">
+      <h2>Six weeks</h2>
+      <table class="os-weeks">
+        <thead><tr><th>Week</th><th>What the pair installs</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Diagnosis. Brand vs revenue system. Listings vs turns. Theater vs now.</td></tr>
+          <tr><td>2</td><td>Mandate. Who owns the number. Who owns the work. What is not yours.</td></tr>
+          <tr><td>3</td><td>Scoreboard. Six numbers. One Monday page.</td></tr>
+          <tr><td>4</td><td>Four AI jobs. Brief, waste, drafts for your best customer, content that can ship.</td></tr>
+          <tr><td>5</td><td>Creative bar and stop list. Paid that does not bid against itself.</td></tr>
+          <tr><td>6</td><td>30/60/90. The weekly room. How the pair runs it after.</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:20px;">Live sessions, 75 minutes. Office hours. Templates you keep. Cap of 8 to 12 people so the room stays a working room.</p>
+    </div>
+  </section>
+
+  <section class="os-section os-section--dark" id="pricing">
+    <div class="container" style="max-width:900px;">
+      <h2>Founding cohort pricing</h2>
+      <p>The pair is the product. Waitlist holds this rate for cohort 1. After that, list price steps up.</p>
+      <div class="os-price">
+        <article class="is-hero">
+          <span class="tag">Recommended</span>
+          <strong>$6,000</strong>
+          <span>Founder + marketing lead. Two seats. One week.</span>
+        </article>
+        <article>
+          <span class="tag">One seat</span>
+          <strong>$3,500</strong>
+          <span>If you are buying alone. You can add a lead later if a seat is open.</span>
+        </article>
+        <article>
+          <span class="tag">Team of three</span>
+          <strong>$8,500</strong>
+          <span>Founder, marketing lead, and one more operator (sales or ops).</span>
+        </article>
+      </div>
+      <p>A short fit conversation before checkout. If the pair is not ready, I will say so. Not a ChatGPT tour. Not a certificate.</p>
+    </div>
+  </section>
+
+  <section class="os-section" id="waitlist">
+    <div class="container">
+      <div class="os-form">
+        <h2>Join the waitlist</h2>
+        <p style="margin-bottom:24px;">Tell me who is coming into the room and what you are trying to move. I will write when cohort 1 has dates. Waitlist holds founding pair pricing. A short conversation before anyone pays. If it is not the right room, I will say so.</p>
+        <form id="osWaitlist" novalidate>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization" />
+          </div>
+          <div class="form-group">
+            <label for="seat">Your seat</label>
+            <select id="seat" name="seat" required>
+              <option value="founder-ceo">Founder / owner</option>
+              <option value="marketing-lead">I run marketing</option>
+              <option value="executive">I own the number (GM / exec)</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pairing">How you want to buy</label>
+            <select id="pairing" name="pairing" required>
+              <option value="pair">Two of us (owner + marketing)</option>
+              <option value="solo">Just me for now</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="number">What number are you trying to move in 90 days? (optional)</label>
+            <textarea id="number" name="number" rows="3" placeholder="Sales this quarter. Repeat customers. Pipeline. Whatever you actually look at on Monday."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="osSubmit">Join the waitlist</button>
+          <p class="note">No spam. I will only write about The Commercial OS and the fit conversation.</p>
+          <p class="err" id="osErr" hidden></p>
+        </form>
+        <p class="ok" id="osOk" hidden>You are on the waitlist. I will write you when dates lock. If you already know this is the room, you can also <a href="https://calendar.app.google/b2CjMMHJAjoiyUkZ6" target="_blank" rel="noopener">book a fit conversation</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="os-section os-section--dark">
+    <div class="container os-narrow">
+      <h2>Who is teaching it</h2>
+      <p>I’m Lynn. I have run marketing inside big companies (Disney Consumer Products, Amazon Fashion) and I have sat with small teams when the listing was live and nothing was turning. I will not bury you in a deck. We install a week you can run when I am not on the call.</p>
+      <p style="margin-top:24px;font-size:14px;color:var(--text-muted);">Have a job and want evenings back? That is <a href="/more-living.html" style="color:var(--gold-light);">More Living</a>. This page is the company install.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Lynn Fernando. All rights reserved. · <a href="/">Home</a> · <a href="/services/">Services</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/script.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById('osWaitlist');
+      var ok = document.getElementById('osOk');
+      var err = document.getElementById('osErr');
+      var btn = document.getElementById('osSubmit');
+      if (!form) return;
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        err.hidden = true;
+        btn.disabled = true;
+        var payload = {
+          name: form.name.value.trim(),
+          email: form.email.value.trim(),
+          company: form.company.value.trim(),
+          seat: form.seat.value,
+          pairing: form.pairing.value,
+          number: form.number.value.trim(),
+          website: form.website.value,
+          source: 'the-commercial-os'
+        };
+        try {
+          var res = await fetch('/the-commercial-os-waitlist.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          var data = await res.json();
+          if (!res.ok || !data.ok) throw new Error(data.error || 'Could not join');
+          form.hidden = true;
+          ok.hidden = false;
+          if (typeof gtag === 'function') gtag('event', 'generate_lead', { event_category: 'commercial_os', event_label: payload.pairing });
+        } catch (ex) {
+          err.textContent = 'Something did not go through. Email lynn@revglobalinc.com and I will put you on the list.';
+          err.hidden = false;
+          btn.disabled = false;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

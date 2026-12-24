@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K1GSKJ25Q4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K1GSKJ25Q4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strategic Philanthropy Playbook | Lynn Fernando</title>
+  <meta name="description" content="A framework for building a philanthropic portfolio with the same rigor you apply to investing. Thesis development, giving tiers, impact measurement, and a ready-to-use giving plan template." />
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lynnfernando.com/resources/strategic-philanthropy-playbook.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Strategic Philanthropy Playbook | Lynn Fernando" />
+  <meta property="og:description" content="A framework for building a philanthropic portfolio with the same rigor you apply to investing. Thesis development, giving tiers, impact measurement, and a ready-to-use giving plan template." />
+  <meta property="og:url" content="https://lynnfernando.com/resources/strategic-philanthropy-playbook.html" />
+  <meta property="og:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Lynn Fernando" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Strategic Philanthropy Playbook | Lynn Fernando" />
+  <meta name="twitter:description" content="A framework for building a philanthropic portfolio with the same rigor you apply to investing. Thesis development, giving tiers, impact measurement, and a ready-to-use giving plan template." />
+  <meta name="twitter:image" content="https://lynnfernando.com/images/lynn-fernando.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./resources.css" />
+  <style>
+    .playbook-content { display: block; margin-top: 0; }
+    .playbook-content.visible { display: block; }
+
+    .section-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #c9a84c;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 34px;
+      font-weight: 300;
+      color: #f5f0eb;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .section-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: #c0b9b0;
+      line-height: 1.75;
+      max-width: 640px;
+      margin-bottom: 36px;
+    }
+
+    .tier-card {
+      padding: 32px 28px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 3px;
+      margin-bottom: 20px;
+      transition: border-color 0.3s;
+    }
+    .tier-card:hover { border-color: rgba(201,168,76,0.25); }
+    .tier-card__header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .tier-card__num {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: #1a1a1a;
+      border: 1px solid rgba(201,168,76,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 300;
+      color: #c9a84c;
+      flex-shrink: 0;
+    }
+    .tier-card__title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      font-weight: 300;
+      color: #f5f0eb;
+      line-height: 1.2;
+    }
+    .tier-card__sub {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c9a84c;
+    }
+    .tier-card__text {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: #c0b9b0;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .tier-card__examples {
+      padding: 16px 20px;
+      background: rgba(201,168,76,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 3px;
+    }
+    .tier-card__examples-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.5);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .tier-card__examples-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #c9a84c;
+      line-height: 1.65;
+    }
+
+    .metric-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px 24px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 3px;
+      margin-bottom: 12px;
+    }
+    .metric-row__icon {
+      font-size: 18px;
+      flex-shrink: 0;
+      width: 28px;
+      text-align: center;
+      margin-top: 2px;
+    }
+    .metric-row__body { flex: 1; }
+    .metric-row__title {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      color: #f5f0eb;
+      margin-bottom: 6px;
+    }
+    .metric-row__text {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #8a8a8a;
+      line-height: 1.65;
+    }
+
+    .plan-block {
+      padding: 24px 28px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 3px;
+      margin-bottom: 16px;
+    }
+    .plan-block__label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #8a8a8a;
+      margin-bottom: 10px;
+    }
+    .plan-block__text {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      color: #c0b9b0;
+      line-height: 1.8;
+    }
+    .plan-block__fill {
+      color: #c9a84c;
+      font-style: italic;
+      border-bottom: 1px dashed rgba(201,168,76,0.4);
+      padding-bottom: 1px;
+    }
+  </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Strategic Philanthropy Playbook | Lynn Fernando",
+  "datePublished": "2026-07-31",
+  "dateModified": "2026-07-31",
+  "author": {
+    "@type": "Person",
+    "name": "Lynn Fernando",
+    "url": "https://lynnfernando.com/about.html",
+    "jobTitle": "CEO & Principal of REV Global"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Lynn Fernando",
+    "url": "https://lynnfernando.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://lynnfernando.com/resources/strategic-philanthropy-playbook.html"
+  },
+  "description": "A framework for building a philanthropic portfolio with the same rigor you apply to investing. Thesis development, giving tiers, impact measurement, and a ready-to-use giving plan template.",
+  "image": "https://lynnfernando.com/images/lynn-fernando.jpg"
+}
+</script>
+</head>
+<body>
+<img src="https://tracker.metricool.com/c3po.jpg?hash=46efb82bdcd29f3211fbc72f7022c210" width="1" height="1" alt="" style="position:absolute;width:1px;height:1px;border:0;opacity:0;pointer-events:none" aria-hidden="true"/>
+
+<!-- NAV -->
+<nav class="res-nav">
+  <div class="res-nav__inner">
+    <a href="../index.html#resources" class="res-nav__back">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+        <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Resources
+    </a>
+    <a href="../index.html" class="res-nav__logo">Lynn Fernando</a>
+      <div class="res-nav__social">
+        <a href="https://www.instagram.com/lynnfernandoofficial" target="_blank" rel="me noopener" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.6"/><circle cx="17.35" cy="6.65" r="1.05" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lynnfernando/" target="_blank" rel="me noopener" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S.02 4.88.02 3.5 1.14 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8.25h4.56V23H.22V8.25zM8.34 8.25h4.37v2.01h.06c.61-1.16 2.1-2.38 4.32-2.38 4.62 0 5.47 3.04 5.47 6.99V23h-4.56v-6.55c0-1.56-.03-3.57-2.18-3.57-2.18 0-2.51 1.7-2.51 3.46V23H8.34V8.25z"/></svg>
+        </a>
+      </div>
+
+    <a href="../index.html#resources" class="res-nav__resources">All Resources</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="res-hero">
+  <div class="res-hero__inner">
+    <div class="res-hero__meta">
+      <span class="res-hero__tag">Playbook</span>
+
+    </div>
+    <h1 class="res-hero__title">Strategic Philanthropy <em>Playbook</em></h1>
+    <p class="res-hero__desc">Build a philanthropic portfolio with the same rigor you apply to investing. A framework for intentional, measurable, compounding generosity.</p>
+  </div>
+</section>
+
+<!-- BODY -->
+<main class="res-body">
+  <div class="res-content">
+      <div class="playbook-content" >
+
+        <!-- Part 1: Thesis -->
+        <div style="margin-bottom: 64px;">
+          <span class="section-label">Part 01: Define Your Thesis</span>
+          <h2 class="section-title">Build a Thesis Before You Write the Check</h2>
+          <p class="section-desc">The highest-leverage philanthropists treat their giving exactly like an investment portfolio. They define their thesis. They diversify across cause areas. They track outcomes, not just outputs.</p>
+
+          <div class="res-content__pull" style="border-left: 2px solid #c9a84c; padding: 16px 24px; margin: 0 0 32px; background: rgba(201,168,76,0.04);">
+            <p style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 22px; font-weight: 300; font-style: italic; color: #f5f0eb; line-height: 1.4; margin: 0;">"Good intentions without execution change nothing. The same is true of giving."</p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Your Thesis Statement</div>
+            <p class="plan-block__text">I believe the highest-leverage impact I can create is in <span class="plan-block__fill">[cause area 1]</span> and <span class="plan-block__fill">[cause area 2]</span>, because <span class="plan-block__fill">[why these areas matter to you personally]</span>. I will focus my giving on <span class="plan-block__fill">[geography or population]</span> and commit to reviewing allocations <span class="plan-block__fill">[quarterly / annually]</span>.</p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Thesis Criteria</div>
+            <p class="plan-block__text">Choose 1-2 cause areas where you have: genuine conviction, some relevant knowledge or network, and the willingness to go deep. Spreading dollars thin across twenty unrelated causes feels generous. It rarely produces meaningful change anywhere.</p>
+          </div>
+        </div>
+
+        <!-- Part 2: Three Tiers -->
+        <div style="margin-bottom: 64px;">
+          <span class="section-label">Part 02: The 3-Tier Giving Model</span>
+          <h2 class="section-title">Diversify the Type of Work You Fund</h2>
+          <p class="section-desc">Within your chosen cause areas, fund across three layers. No single layer solves the problem alone, but together, they create compounding impact.</p>
+
+          <div class="tier-card">
+            <div class="tier-card__header">
+              <div class="tier-card__num">1</div>
+              <div>
+                <div class="tier-card__title">Direct Service Organizations</div>
+                <div class="tier-card__sub">Immediate Impact</div>
+              </div>
+            </div>
+            <div class="tier-card__text">Organizations doing hands-on work on the ground: feeding people, teaching students, providing shelter, running clinics. This is where your giving creates visible, immediate change. It's also where most giving begins and ends. That's not enough.</div>
+            <div class="tier-card__examples">
+              <span class="tier-card__examples-label">Examples</span>
+              <div class="tier-card__examples-text">After-school tutoring programs, community food banks, free health clinics, scholarship funds, women's shelters</div>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-card__header">
+              <div class="tier-card__num">2</div>
+              <div>
+                <div class="tier-card__title">Systems-Change Organizations</div>
+                <div class="tier-card__sub">Root Cause Work</div>
+              </div>
+            </div>
+            <div class="tier-card__text">Organizations tackling the root causes that create the need for direct service in the first place. Workforce development, education infrastructure, economic empowerment programs. These take longer to show results but produce compounding returns over decades.</div>
+            <div class="tier-card__examples">
+              <span class="tier-card__examples-label">Examples</span>
+              <div class="tier-card__examples-text">Job training programs, financial literacy initiatives, community development corporations, education access organizations, microfinance</div>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-card__header">
+              <div class="tier-card__num">3</div>
+              <div>
+                <div class="tier-card__title">Advocacy &amp; Policy Organizations</div>
+                <div class="tier-card__sub">Structural Change</div>
+              </div>
+            </div>
+            <div class="tier-card__text">Organizations working to shift the conditions everyone else operates within: policy reform, research, public awareness campaigns. This is the highest-leverage layer because a single policy change can affect millions. It's also the hardest to measure.</div>
+            <div class="tier-card__examples">
+              <span class="tier-card__examples-label">Examples</span>
+              <div class="tier-card__examples-text">Education policy think tanks, gender equity research, housing reform advocacy, environmental justice orgs, legal aid organizations</div>
+            </div>
+          </div>
+
+          <div class="plan-block" style="margin-top: 24px;">
+            <div class="plan-block__label">Suggested Allocation</div>
+            <p class="plan-block__text"><strong style="color: #f5f0eb;">50%</strong> Direct Service &middot; <strong style="color: #f5f0eb;">30%</strong> Systems Change &middot; <strong style="color: #f5f0eb;">20%</strong> Advocacy &amp; Policy<br>Adjust based on your thesis and risk tolerance. The point is intentional diversification, not perfection.</p>
+          </div>
+        </div>
+
+        <!-- Part 3: Impact Measurement -->
+        <div style="margin-bottom: 64px;">
+          <span class="section-label">Part 03: Measure What Matters</span>
+          <h2 class="section-title">Impact Measurement Framework</h2>
+          <p class="section-desc">Ask the organizations you fund what success looks like in twelve months, and then ask again in twelve months. This isn't adversarial. It's respectful.</p>
+
+          <div class="metric-row">
+            <div class="metric-row__icon">&#9733;</div>
+            <div class="metric-row__body">
+              <div class="metric-row__title">Ask for outcomes, not outputs</div>
+              <div class="metric-row__text">"We served 500 meals" is an output. "85% of participants reported food security for the first time in 12 months" is an outcome. Fund organizations that know the difference.</div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-row__icon">&#9733;</div>
+            <div class="metric-row__body">
+              <div class="metric-row__title">Request a 12-month impact report</div>
+              <div class="metric-row__text">Organizations that can't articulate their outcomes with specificity often can't achieve them. The ones who can will welcome the question. It tells them you're a serious partner.</div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-row__icon">&#9733;</div>
+            <div class="metric-row__body">
+              <div class="metric-row__title">Track your cost-per-outcome</div>
+              <div class="metric-row__text">Not cost-per-donation. What did each dollar actually produce? Compare across your portfolio. This isn't cold; it's how you maximize the impact of every dollar you give.</div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-row__icon">&#9733;</div>
+            <div class="metric-row__body">
+              <div class="metric-row__title">Annual portfolio review</div>
+              <div class="metric-row__text">Revisit your allocations every year. Some organizations will outperform. Some will underdeliver. Reallocate with the same discipline you'd apply to your investment portfolio.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Part 4: Giving Plan Template -->
+        <div style="margin-bottom: 64px;">
+          <span class="section-label">Part 04: Your Giving Plan</span>
+          <h2 class="section-title">Fill-in-the-Blank Giving Plan</h2>
+          <p class="section-desc">Use this template to formalize your philanthropic strategy. Print it. Revisit it quarterly. Treat it like the investment thesis it is.</p>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Annual Giving Budget</div>
+            <p class="plan-block__text">I will commit <span class="plan-block__fill">[$X]</span> annually to philanthropic giving, representing <span class="plan-block__fill">[X%]</span> of my annual income / net worth growth. This will be allocated across <span class="plan-block__fill">[number]</span> organizations.</p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Cause Areas</div>
+            <p class="plan-block__text">Primary: <span class="plan-block__fill">[cause area]</span><br>Secondary: <span class="plan-block__fill">[cause area]</span><br>Geography: <span class="plan-block__fill">[local / national / global]</span></p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Portfolio Allocation</div>
+            <p class="plan-block__text">Direct Service: <span class="plan-block__fill">[X%]</span> &mdash; <span class="plan-block__fill">[org names]</span><br>Systems Change: <span class="plan-block__fill">[X%]</span> &mdash; <span class="plan-block__fill">[org names]</span><br>Advocacy: <span class="plan-block__fill">[X%]</span> &mdash; <span class="plan-block__fill">[org names]</span></p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Beyond Capital</div>
+            <p class="plan-block__text">In addition to financial giving, I will contribute: <span class="plan-block__fill">[board service / mentoring / pro-bono work / event hosting / network introductions]</span> to <span class="plan-block__fill">[which organizations]</span>.</p>
+          </div>
+
+          <div class="plan-block">
+            <div class="plan-block__label">Review Cadence</div>
+            <p class="plan-block__text">I will review my philanthropic portfolio <span class="plan-block__fill">[quarterly / semi-annually / annually]</span> and request impact reports from each organization by <span class="plan-block__fill">[date]</span>.</p>
+          </div>
+        </div>
+
+        <!-- Bonus: Ayana -->
+        <div style="margin-bottom: 64px; padding: 36px 32px; background: #111; border: 1px solid rgba(201,168,76,0.2); border-radius: 4px;">
+          <span class="section-label">Bonus: Case Study</span>
+          <h2 class="section-title" style="font-size: 28px;">How the Ayana Foundation Applies This Framework</h2>
+          <p style="font-family: 'Inter', sans-serif; font-size: 15px; color: #c0b9b0; line-height: 1.75; margin-bottom: 20px;">The Ayana Foundation, co-founded by Lynn, focuses on education, women's empowerment, and community development. Here's how the framework plays out in practice:</p>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 12px;">
+            <li style="font-size: 14px; color: #c0b9b0; line-height: 1.7; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #c9a84c; font-size: 12px; top: 3px;">&#9656;</span><strong style="color: #f5f0eb;">Thesis:</strong> Education and economic empowerment for women and underserved communities</li>
+            <li style="font-size: 14px; color: #c0b9b0; line-height: 1.7; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #c9a84c; font-size: 12px; top: 3px;">&#9656;</span><strong style="color: #f5f0eb;">Tier 1:</strong> Direct scholarships, school supply drives, community events</li>
+            <li style="font-size: 14px; color: #c0b9b0; line-height: 1.7; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #c9a84c; font-size: 12px; top: 3px;">&#9656;</span><strong style="color: #f5f0eb;">Tier 2:</strong> Financial literacy programs, mentorship networks, entrepreneur incubation</li>
+            <li style="font-size: 14px; color: #c0b9b0; line-height: 1.7; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #c9a84c; font-size: 12px; top: 3px;">&#9656;</span><strong style="color: #f5f0eb;">Tier 3:</strong> Partnerships with policy organizations focused on education equity</li>
+            <li style="font-size: 14px; color: #c0b9b0; line-height: 1.7; padding-left: 20px; position: relative;"><span style="position: absolute; left: 0; color: #c9a84c; font-size: 12px; top: 3px;">&#9656;</span><strong style="color: #f5f0eb;">Beyond capital:</strong> Lynn contributes board leadership, network access, and a fundraiser gala in Los Angeles</li>
+          </ul>
+          <div style="margin-top: 24px;">
+            <a href="https://ayana.org" target="_blank" rel="noopener" style="font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #c9a84c; text-decoration: none;">Learn About the Ayana Foundation &rarr;</a>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div style="text-align: center; padding: 48px 0 24px; border-top: 1px solid rgba(255,255,255,0.07);">
+          <span class="section-label">Want to Get Involved?</span>
+          <h2 class="section-title" style="max-width: 500px; margin: 0 auto 16px;">Support the Ayana <em>Foundation</em></h2>
+          <p class="section-desc" style="max-width: 460px; margin: 0 auto 32px;">Lynn is hosting a fundraiser gala in Los Angeles and looking for sponsors, donors, speakers, and partners. Be part of something meaningful.</p>
+          <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+            <a href="https://calendar.app.google/uy2V7beBmZ3WiRDk8" target="_blank" rel="noopener" class="btn btn-primary" style="width: auto;">Get Involved</a>
+            <a href="https://ayana.org" target="_blank" rel="noopener" class="btn btn-outline" style="width: auto;">Visit Ayana.org</a>
+          </div>
+        </div>
+
+      </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="res-footer">
+  <div class="res-footer__inner">
+    <p class="res-footer__copy">&copy; 2026 Lynn Fernando. All rights reserved.</p>
+    <nav class="res-footer__links">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#resources">Resources</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+
+</body>
+</html>
